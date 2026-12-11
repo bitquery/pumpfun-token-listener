@@ -1,0 +1,241 @@
+NEW  DtDLLFiZH8sbDN6wjpB8TNQSp7gw8ZLM4apmN5xgpump WISH (christmas) creator 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p slot 480124602
+BUY #1 WISH 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p paid 0.985371984 SOL, 0 slots after launch
+BUY #2 WISH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.119919770 SOL, 3 slots after launch
+BUY #3 WISH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.052722416 SOL, 4 slots after launch
+NEW  6XGpwGaxW5J51ULgopXXEXDvZBcBerTGHPMpiDQhpump HD (HopeDog) creator 4HXb7ivgvjbHC3TBesmmD9LovH8tmTv9DZsq12GMvEpU slot 480124617
+BUY #1 HD 4HXb7ivgvjbHC3TBesmmD9LovH8tmTv9DZsq12GMvEpU paid 5.500000000 SOL, 0 slots after launch
+BUY #2 HD AaDKP3FLuZ2RgwzKw83RpdnpABAhAEK1ZWcWthftZzmq paid 1.800000000 SOL, 0 slots after launch
+BUY #3 HD BnFJe7anmakgWftK39B5zca7hXya347FRnBoLiy3yLXr paid 1.800000000 SOL, 0 slots after launch
+BUY #4 HD 5upJwedwxNGdUY8dhTADy2gGVT5SkhdQ8ca6TZi1MXQU paid 1.800000000 SOL, 0 slots after launch
+BUY #5 HD G43JmSYJM7aYgPRwGe4RkRPa9XSFZU8bBA7PoDrWXQvu paid 2.926383171 SOL, 1 slots after launch
+BUY #4 WISH G7WxYeMXoDXxrVducvvNTXssPAgLZTBAh4nLsNvdNCWz paid 0.283555555 SOL, 20 slots after launch
+NEW  7tRtozZDRZDripqfaEVJmGJcmggbEToHxLTgdyYYpump TOAD (The Toad Cat) creator 8fo2yT8DNVNjvKVYEQ81SsGQo9DLMcnkGD7eRCr6zdhv slot 480124624
+BUY #1 TOAD 8fo2yT8DNVNjvKVYEQ81SsGQo9DLMcnkGD7eRCr6zdhv paid 0.790123455 SOL, 0 slots after launch
+NEW  5WWyqFR2jGJXnFjNKBTNSmAX1kVNPzha7ksXJSTWpump XD (XD) creator HawG8EHW5FvV9g2cWxa2aXsw7B3EBiAdFQP7T6qiyTfC slot 480124634
+BUY #1 XD HawG8EHW5FvV9g2cWxa2aXsw7B3EBiAdFQP7T6qiyTfC paid 0.000098570 SOL, 0 slots after launch
+NEW  2toKAzM3LTeu4D1REUrJXxVnbnZU1uLuqpr211hNpump Starknet (Starknet) creator 2VyEMCBAyGsS7AgpKZ7MS57VCSFtWHsTJkE5ca63wgck slot 480124636
+BUY #1 Starknet 2VyEMCBAyGsS7AgpKZ7MS57VCSFtWHsTJkE5ca63wgck paid 4.819753085 SOL, 0 slots after launch
+BUY #2 Starknet T9qvX3sp8RpCwd39QEGd2Pp38GgfBRRUKW2XPiQT2us paid 0.049736298 SOL, 0 slots after launch
+BUY #3 Starknet 5e8vdaXUtrfbSvyf8YpkjqBunK4DpkWtyTCBJNcuAaED paid 0.059259259 SOL, 2 slots after launch
+BUY #4 Starknet FV5BgyXLNT6PVyxDXyTWyAc7zGa1HAEVuFYhsePp2hdd paid 0.020079573 SOL, 3 slots after launch
+BUY #5 Starknet FuGnt4ad8EYGAoSiLintqAs15Py9euZSWtcPhzCccETB paid 0.062222221 SOL, 3 slots after launch
+BUY #2 TOAD BEwDVFTrbTgKhU1kTxg9pFTaGhJqyQgKkpmnebeAF3HN paid 0.049160493 SOL, 17 slots after launch
+BUY #3 TOAD ACSzfEnXbGaxBN1iD2pR1C6tQYSiBvqGPx8Wx1ZTbV2o paid 0.007822221 SOL, 19 slots after launch
+BUY #4 TOAD ACSzfEnXbGaxBN1iD2pR1C6tQYSiBvqGPx8Wx1ZTbV2o paid 0.007822221 SOL, 22 slots after launch
+NEW  5uwzojivUwyPxDwPzCifrEkN7M48Pi2eBo9GBydepump CDA (MY NIGGA) creator 9rULKFd7tZkEZj3ysNLV6LAjZfKBR9Cp6SpYPfXYspm6 slot 480124648
+BUY #1 CDA 9rULKFd7tZkEZj3ysNLV6LAjZfKBR9Cp6SpYPfXYspm6 paid 0.077868179 SOL, 0 slots after launch
+BUY #5 WISH 8nCxWsU9Wa3bp34Zd3oDtcZZRz2ekz2GJPon4cL5ch8w paid 0.008319345 SOL, 48 slots after launch
+BUY #2 CDA Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.013144148 SOL, 2 slots after launch
+BUY #3 CDA Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.039681374 SOL, 4 slots after launch
+BUY #5 TOAD ACSzfEnXbGaxBN1iD2pR1C6tQYSiBvqGPx8Wx1ZTbV2o paid 0.007822221 SOL, 29 slots after launch
+BUY #4 CDA FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.086790997 SOL, 21 slots after launch
+NEW  6qy8AqB8ApFX4tmrK4dQQq2VB4UejR3ikcGSr7thS2T6 LIKE (Like Club) creator 7JXZxeQ2TUjJyZw1mdME2GYNeWvyUE6SmiSw39NJMxZs slot 480124670
+BUY #1 LIKE 7JXZxeQ2TUjJyZw1mdME2GYNeWvyUE6SmiSw39NJMxZs paid 0.029629629 SOL, 0 slots after launch
+BUY #5 CDA Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.035378480 SOL, 23 slots after launch
+BUY #2 LIKE 6Mwax1k3F3DdrY2DbwLXygWoPKsmQB9pv6yzZNRMQfxS paid 0.001975308 SOL, 3 slots after launch
+NEW  23xpT7jFwg7wa5c1AbK4fMpap4Pxk38HaXBPxREepump believeinu (believe in u) creator DwyEawtMyDDVFxgLvaLrDkbQYi8hTb6YWgrpJCKB6UVC slot 480124682
+BUY #1 believeinu DwyEawtMyDDVFxgLvaLrDkbQYi8hTb6YWgrpJCKB6UVC paid 3.000000000 SOL, 0 slots after launch
+BUY #2 believeinu 6p7vb4gzyafptBJeS7wRNoCZQkGApZrDYYfAaVXpcHJu paid 2.962962962 SOL, 1 slots after launch
+BUY #3 believeinu Ca9uop1Qmobv8wizP5aM9ampmpGciEpikQ3NpBPcrFS5 paid 1.481481480 SOL, 1 slots after launch
+BUY #4 believeinu 2x72mzu84rGMpB1jD7wBURwz2YsEENFxqM431D4pnzkQ paid 0.032329686 SOL, 1 slots after launch
+BUY #5 believeinu 7sNoGcoSmj18CMrhRA6a2zkTz2Yf6kAmFugdfoCBj7Tn paid 0.324519535 SOL, 4 slots after launch
+NEW  EzVYudWQsDTJ2ur3Vzd9F9KdppJ8TbBNqn5VCx9Lpump CZ (binance) creator EYpRpc2qqqenLQ8zK7uU9c5ZJeQS7dPBGiHtcbgfoGTh slot 480124700
+BUY #1 CZ EYpRpc2qqqenLQ8zK7uU9c5ZJeQS7dPBGiHtcbgfoGTh paid 0.059170466 SOL, 0 slots after launch
+NEW  BQ2xAui62aQmpd9SRv6fYmwZeRbVffpuD1ohNM6Ppump goodcoin (goodcoin) creator HPzWfoAcogVQPxx65zQ1s5QF23ib5ecjCFytxE5Je1Dt slot 480124704
+BUY #1 goodcoin HPzWfoAcogVQPxx65zQ1s5QF23ib5ecjCFytxE5Je1Dt paid 5.000000000 SOL, 0 slots after launch
+BUY #2 goodcoin Gp6z9QNVJGwS7VhrDCjcbEhLcKXhcuKU9HwoRQnTHrs5 paid 0.342298288 SOL, 0 slots after launch
+BUY #3 goodcoin haqq6qnVBCZt97amh9VUFZRFCkD6NJxoYifacCuqqqq paid 0.342298288 SOL, 0 slots after launch
+BUY #4 goodcoin 4fwEmcxiCyZB5faRQJ8QKRREwzNTGvKyrdKvyJFnTdx2 paid 0.009877749 SOL, 0 slots after launch
+BUY #5 goodcoin 9FQnf1QFTg8TZ6AJEffsfa7CNQJGALecmPtkYoTYUPFj paid 0.049382715 SOL, 1 slots after launch
+BUY #2 CZ G7WxYeMXoDXxrVducvvNTXssPAgLZTBAh4nLsNvdNCWz paid 0.283555555 SOL, 8 slots after launch
+BUY #3 LIKE 7sGXvusPhGxytp5jdB5VNBKQfuj4JZ6bbArSeinUHrvK paid 0.003450581 SOL, 40 slots after launch
+NEW  81F5HvxAm817whADqjidVsGi1KVoc4M9sovHQ8y5pump 10K (Worstgame ) creator FKgmHJ4rSxdsxdo5hEBPmp9N3qA4Zs1kVvvPpPkzFWFK slot 480124712
+BUY #1 10K FKgmHJ4rSxdsxdo5hEBPmp9N3qA4Zs1kVvvPpPkzFWFK paid 0.887309514 SOL, 0 slots after launch
+BUY #3 CZ Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.065279584 SOL, 17 slots after launch
+BUY #4 CZ ACSzfEnXbGaxBN1iD2pR1C6tQYSiBvqGPx8Wx1ZTbV2o paid 0.007822221 SOL, 17 slots after launch
+BUY #5 CZ ACSzfEnXbGaxBN1iD2pR1C6tQYSiBvqGPx8Wx1ZTbV2o paid 0.007822221 SOL, 18 slots after launch
+BUY #2 10K Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.073380496 SOL, 9 slots after launch
+BUY #3 10K Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.202513454 SOL, 12 slots after launch
+NEW  6wgs3dQkYUwC4679BZXUmPfUZVUb6kkEHnvqAS7ypump $MFRG (🐸 Moon Frog) creator QX9mQm7WAqBRUU69rxy7YMr86FDZapU64x7XRUZuMZn slot 480124724
+BUY #1 $MFRG QX9mQm7WAqBRUU69rxy7YMr86FDZapU64x7XRUZuMZn paid 0.097383472 SOL, 0 slots after launch
+BUY #4 10K Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.116436666 SOL, 14 slots after launch
+BUY #5 10K BEwDVFTrbTgKhU1kTxg9pFTaGhJqyQgKkpmnebeAF3HN paid 0.049160493 SOL, 22 slots after launch
+NEW  Cazsyqw1Mj2uvEB3M7GYcgWTQCyzqfqD9duoxQCSpump WISH (christmas) creator 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p slot 480124747
+BUY #1 WISH 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p paid 0.985371984 SOL, 0 slots after launch
+BUY #2 $MFRG 56SKs6ozffczShQkGL2mUzxsp592qDvmGdLTt34wNRei paid 0.049185184 SOL, 26 slots after launch
+BUY #3 $MFRG CqZMUUm5JjsUVUo7KMxGtUckgFxN4DGVvXxf3WBDXgfP paid 0.024444443 SOL, 27 slots after launch
+BUY #4 $MFRG Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.020207492 SOL, 38 slots after launch
+NEW  4j61PtGWSRLmvs3ExXhyMPDZJny6p4yC49N6gRXrfbbg CLICK (Clicked Luck) creator 2mL7287vb1fkbWcF2n75jYa6dtugeAfda6TWPLuUfhob slot 480124763
+BUY #1 CLICK 2mL7287vb1fkbWcF2n75jYa6dtugeAfda6TWPLuUfhob paid 1.000000000 SOL, 0 slots after launch
+BUY #2 CLICK DFZLdjAszpkKs4VRdAfQqkD1kUvftE7SphLfRUk9cnSV paid 1.347163952 SOL, 0 slots after launch
+BUY #3 CLICK AmN88ff21osxR5CWnawN3GWDbpKtReCzDABdGWQvdLyB paid 0.118518518 SOL, 1 slots after launch
+BUY #5 $MFRG FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.375596665 SOL, 40 slots after launch
+BUY #2 WISH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.205524261 SOL, 19 slots after launch
+BUY #3 WISH FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.086801599 SOL, 22 slots after launch
+NEW  GPv6cvbA3BCKBVf4nsPupKV3srZv4ZVcL3JGYKHkpump trench (trench life) creator 7ETWxhrz4cKDHDHzPK3fSisVRWCrnbBWgJtnQ8wVbyvi slot 480124770
+BUY #1 trench 7ETWxhrz4cKDHDHzPK3fSisVRWCrnbBWgJtnQ8wVbyvi paid 0.077907289 SOL, 0 slots after launch
+BUY #4 WISH ACSzfEnXbGaxBN1iD2pR1C6tQYSiBvqGPx8Wx1ZTbV2o paid 0.007822221 SOL, 25 slots after launch
+BUY #5 WISH ACSzfEnXbGaxBN1iD2pR1C6tQYSiBvqGPx8Wx1ZTbV2o paid 0.007822221 SOL, 26 slots after launch
+BUY #2 trench Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.011272499 SOL, 5 slots after launch
+BUY #3 trench 56SKs6ozffczShQkGL2mUzxsp592qDvmGdLTt34wNRei paid 0.098370369 SOL, 20 slots after launch
+BUY #4 trench Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.033287139 SOL, 20 slots after launch
+BUY #5 trench Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.049773421 SOL, 25 slots after launch
+NEW  6r5Z74oUui9CssRcsN9c8DGzqqSm3gwd8j5fLptRpump Fartcoin (Fartcoin) creator BCyNgSB1njYWrjHubBc56UXqDqzc4ixk8UHPhGbTQ5aQ slot 480124806
+BUY #1 Fartcoin BCyNgSB1njYWrjHubBc56UXqDqzc4ixk8UHPhGbTQ5aQ paid 1.000000000 SOL, 0 slots after launch
+BUY #2 Fartcoin BCyNgSB1njYWrjHubBc56UXqDqzc4ixk8UHPhGbTQ5aQ paid 0.098765431 SOL, 8 slots after launch
+BUY #3 Fartcoin BCyNgSB1njYWrjHubBc56UXqDqzc4ixk8UHPhGbTQ5aQ paid 0.098765431 SOL, 10 slots after launch
+BUY #4 Fartcoin Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.221246531 SOL, 12 slots after launch
+BUY #5 Fartcoin BCyNgSB1njYWrjHubBc56UXqDqzc4ixk8UHPhGbTQ5aQ paid 0.098765431 SOL, 12 slots after launch
+NEW  CYG8aMkCjUoLu1bcTQGoXd8XPjAtr54XXsCSptGmpump ??? (???) creator Eo9uvmDs4U1dZgmb1FcijpJRXWeH6sAAmNaopM7Mm9GT slot 480124822
+BUY #1 ??? Eo9uvmDs4U1dZgmb1FcijpJRXWeH6sAAmNaopM7Mm9GT paid 0.087510608 SOL, 0 slots after launch
+NEW  C35jiVgv5XLLUm99nVNkqYZNSKbeqYJqfFA5qgPSpump $HAVOC (HAVOC) creator 13XfHNQTeQ4yMkk7SX5rWTdfW8PDkYCB7hgkGCxJrZ8N slot 480124826
+BUY #1 $HAVOC 13XfHNQTeQ4yMkk7SX5rWTdfW8PDkYCB7hgkGCxJrZ8N paid 0.097383472 SOL, 0 slots after launch
+BUY #2 ??? 6161BYCXW2jVd2UPtEHJjaZKMAGz8PZEb8mZzAAKQWXk paid 0.246913579 SOL, 5 slots after launch
+BUY #3 ??? 8qU9nMm5mJ95TgWxL9hrUgds4cZnUZUf6FGh9cwU2ehU paid 0.100000000 SOL, 5 slots after launch
+BUY #4 ??? Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.110035177 SOL, 10 slots after launch
+BUY #2 $HAVOC Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.023479155 SOL, 5 slots after launch
+BUY #3 $HAVOC Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.029260841 SOL, 8 slots after launch
+BUY #5 ??? Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.036031742 SOL, 12 slots after launch
+NEW  Dv4WxhgMuwisTGex1U4gzsDjW6z1GmJ934spw46Cdots DCAT (dotsapdkitty) creator 2RDquYGN6snqgBmZKSWBfrogsEY31UT9UAabj27ZFLtp slot 480124841
+NEW  CbUxTwM9Bv5oMAUhmW6uUkMir2DP71Ec7KY7PTbZpump PussPuss (CaptainPussPuss) creator BAWk9HBUFHAJnNcNukj2LpAftZY42ALK1qCXZ7BHgGEm slot 480124853
+BUY #1 PussPuss BAWk9HBUFHAJnNcNukj2LpAftZY42ALK1qCXZ7BHgGEm paid 0.097334587 SOL, 0 slots after launch
+BUY #2 PussPuss BcXuzeMaHBV6RtJtoniKj1kFJG2ZdFZzYbmcRDsGTLGS paid 0.020117623 SOL, 2 slots after launch
+BUY #4 $HAVOC Dko9EQH1FLaZ56L89z8zLn2RL6VVieaBKH4pN98Ai9EK paid 0.009777777 SOL, 30 slots after launch
+BUY #5 $HAVOC 13XfHNQTeQ4yMkk7SX5rWTdfW8PDkYCB7hgkGCxJrZ8N paid 0.086181966 SOL, 33 slots after launch
+NEW  6CuNzyKxvabHEPFXqhMwA6kDnVMGgJoGYy5Hn7enpump $MFRG (🐸 Moon Frog) creator QX9mQm7WAqBRUU69rxy7YMr86FDZapU64x7XRUZuMZn slot 480124861
+BUY #1 $MFRG QX9mQm7WAqBRUU69rxy7YMr86FDZapU64x7XRUZuMZn paid 0.097383472 SOL, 0 slots after launch
+BUY #3 PussPuss Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.009403488 SOL, 9 slots after launch
+BUY #4 PussPuss Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.016281591 SOL, 14 slots after launch
+BUY #5 PussPuss Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.009467902 SOL, 16 slots after launch
+NEW  AzDNAqHSAys5W1KuJmH18qM62SDeDjzYskxE1HMspump FACET (Facet) creator 6cMF1Svp1kidjoHNEr49y4LVVWgV29TetLUPb8etfzNe slot 480124879
+BUY #1 FACET 9RVT4ZTxQPAm199E5W9gJTd2GjUTQgwYFXtknzi7R2ki paid 1.173594131 SOL, 0 slots after launch
+BUY #2 FACET GQR7nKWRZj3LcuPVSDrjzaqwtEYEvpBS3eF56FB5xjkD paid 1.124694375 SOL, 0 slots after launch
+BUY #3 FACET G43JmSYJM7aYgPRwGe4RkRPa9XSFZU8bBA7PoDrWXQvu paid 1.418092909 SOL, 0 slots after launch
+BUY #4 FACET 6cMF1Svp1kidjoHNEr49y4LVVWgV29TetLUPb8etfzNe paid 0.740740739 SOL, 0 slots after launch
+BUY #5 FACET DzUwJa8txx5BCaFwqC3AaTxcVkUU7KomDLSpCThhu1pr paid 1.261613691 SOL, 0 slots after launch
+BUY #2 $MFRG ACSzfEnXbGaxBN1iD2pR1C6tQYSiBvqGPx8Wx1ZTbV2o paid 0.007822221 SOL, 21 slots after launch
+BUY #3 $MFRG ACSzfEnXbGaxBN1iD2pR1C6tQYSiBvqGPx8Wx1ZTbV2o paid 0.007822221 SOL, 22 slots after launch
+BUY #4 $MFRG Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.044134066 SOL, 24 slots after launch
+BUY #5 $MFRG Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.026759119 SOL, 33 slots after launch
+NEW  2HjdxnJCdqhcVwacWD16GUksUsjqXUGqki786p9bpump SXSN (67%) creator 2ZLtJsJxbknFqtykvTy4dy8JV4oNG7JyyFWBxvwhoNd7 slot 480124905
+BUY #1 SXSN 2ZLtJsJxbknFqtykvTy4dy8JV4oNG7JyyFWBxvwhoNd7 paid 0.334414945 SOL, 0 slots after launch
+BUY #2 SXSN H3858uyhd33iB5BqgN5CWHNZWyzG7xjqdJGNW5voT1dG paid 0.098765431 SOL, 1 slots after launch
+BUY #3 SXSN 6BDbU4t5fSJiVAvwzPpd8jgY885kbormoBEpQsgyPyjd paid 0.024722259 SOL, 2 slots after launch
+BUY #2 XD HawG8EHW5FvV9g2cWxa2aXsw7B3EBiAdFQP7T6qiyTfC paid 0.017348975 SOL, 278 slots after launch
+BUY #1 DCAT 6Bm48DB4ax38R3RkrqKpXzStUBDi5jxhEpn82yWV4j6w paid 0.987654320 SOL, 83 slots after launch
+NEW  DtHKijcVUCTV3UaA9J5CCjTxq9bA2JN1FBJoVo9vpump POSUM (Orbit Possum) creator F4PgTSCmFMiV1ZJZMmpabXLfKyRJsmXNgaEj75jAnZDw slot 480124929
+BUY #1 POSUM F4PgTSCmFMiV1ZJZMmpabXLfKyRJsmXNgaEj75jAnZDw paid 0.098765431 SOL, 0 slots after launch
+NEW  B67db513MFHKM83x1F4J3LfcLykxuDtQn4XEgaXVpump $HAVOC (HAVOC) creator 13XfHNQTeQ4yMkk7SX5rWTdfW8PDkYCB7hgkGCxJrZ8N slot 480124952
+BUY #1 $HAVOC 13XfHNQTeQ4yMkk7SX5rWTdfW8PDkYCB7hgkGCxJrZ8N paid 0.097383472 SOL, 0 slots after launch
+BUY #2 DCAT 4PNFMXEzR2hzZK186pYAdc4wKsrrERJ8s9JCTLTy4a9t paid 0.889581411 SOL, 112 slots after launch
+BUY #3 DCAT 8YpojbwdE8k5Qj7VnvCsjjuTL7CAQVCS8Ft9HBcEtMxt paid 1.065974143 SOL, 112 slots after launch
+NEW  DdzrBwUVyahTVrLnnwDsjceeSvCiCV7H1kAeQWarpump HALH (Haaland Hair) creator 7AUb9nEU22XGL4F32bsFkN59hDq7gPCYSiwR7rXPVwmL slot 480124954
+BUY #1 HALH 7AUb9nEU22XGL4F32bsFkN59hDq7gPCYSiwR7rXPVwmL paid 0.389300075 SOL, 0 slots after launch
+NEW  NqyQigD4BW35jd9FmEpH4skoVBJZ9j8gZv2WvYZpump WISH (christmas) creator 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p slot 480124953
+BUY #1 WISH 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p paid 0.886864210 SOL, 0 slots after launch
+BUY #2 HALH H3858uyhd33iB5BqgN5CWHNZWyzG7xjqdJGNW5voT1dG paid 0.098765431 SOL, 1 slots after launch
+BUY #4 SXSN Bfz7HV5irjFXFDttjHTgC4446sUJcvhoCsK2RXn2KDtX paid 0.009837036 SOL, 50 slots after launch
+BUY #5 SXSN Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.075974144 SOL, 53 slots after launch
+BUY #2 $HAVOC Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.035087264 SOL, 10 slots after launch
+BUY #3 HALH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.072868180 SOL, 12 slots after launch
+BUY #3 $HAVOC 59YQQokLroNEmq1ha3QeNtViPsowqUGmsNvHtMu6EDPA paid 3.664197530 SOL, 16 slots after launch
+BUY #4 $HAVOC Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.723024122 SOL, 17 slots after launch
+BUY #2 WISH FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.086790698 SOL, 17 slots after launch
+BUY #4 HALH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.179947526 SOL, 18 slots after launch
+BUY #5 $HAVOC Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.470760628 SOL, 20 slots after launch
+BUY #3 WISH 56SKs6ozffczShQkGL2mUzxsp592qDvmGdLTt34wNRei paid 0.049185184 SOL, 20 slots after launch
+BUY #4 DCAT 4Yy3xBZnJfhkmFAcV6hgdjWgkkc9oCoWEtcUiXNq5AeY paid 0.493827160 SOL, 133 slots after launch
+BUY #5 HALH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.089882169 SOL, 20 slots after launch
+BUY #5 DCAT 75PFdn38N1nVeRkGTaqfRzu56yroAfY7ZsT8F9ixU5qc paid 1.955555555 SOL, 133 slots after launch
+BUY #4 WISH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.053500871 SOL, 23 slots after launch
+BUY #5 WISH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.194875342 SOL, 25 slots after launch
+NEW  CEFugqtVADhc3uZonf6hfQxRXTpcUtGyQqQMeHeJpump PUSHNOW (Push Now) creator BfoNxdh3AtNGmurhcL8jZs5JwsbBdZVGGN2xP2r8hkTo slot 480124987
+BUY #1 PUSHNOW BfoNxdh3AtNGmurhcL8jZs5JwsbBdZVGGN2xP2r8hkTo paid 1.040118869 SOL, 0 slots after launch
+BUY #2 PUSHNOW DCLc9vFdEqhKDzvBzcUTpQ5kcFau6nHAbaNLcK4LtzkJ paid 2.356435643 SOL, 0 slots after launch
+BUY #3 PUSHNOW FEEXhZ2tBT2FCRj48av3hYLSdRHuidyBhq5uxmKLovzb paid 1.740594059 SOL, 0 slots after launch
+BUY #4 PUSHNOW FeisMdi2deKtkLd7ndj5ULfrkMU2ZncYv95o33uKtWub paid 0.977995109 SOL, 0 slots after launch
+BUY #5 PUSHNOW 28Mz8uGRLj46ddA8aFQCEaeCFsYEebftBJbM6cYBM5Lh paid 0.000006886 SOL, 1 slots after launch
+NEW  Apputbvv2EBVsy6BQy6tsUoeKGzZe7jhoGZ8VvuA4H2K HAT (Hat of Elon) creator 7JXZxeQ2TUjJyZw1mdME2GYNeWvyUE6SmiSw39NJMxZs slot 480124990
+BUY #1 HAT 7JXZxeQ2TUjJyZw1mdME2GYNeWvyUE6SmiSw39NJMxZs paid 0.029629629 SOL, 0 slots after launch
+BUY #2 HAT 6Mwax1k3F3DdrY2DbwLXygWoPKsmQB9pv6yzZNRMQfxS paid 0.001975308 SOL, 2 slots after launch
+BUY #2 POSUM JBtoQozSkuhHapRoZRpkF3UWFHLdLCmPMSVNVvqNVY22 paid 1.644217145 SOL, 66 slots after launch
+BUY #3 POSUM FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.755479468 SOL, 66 slots after launch
+NEW  8zpkh1cK57jyepDyMDtqHiNrNuFCx15SUu7BCWbNpump GOAT (Greatest Of All Titties) creator 2SssDAZBovyY7bnTYH2wFLDL2tpAvQBpAcEywUfbE8GN slot 480124995
+BUY #1 GOAT 2SssDAZBovyY7bnTYH2wFLDL2tpAvQBpAcEywUfbE8GN paid 2.800000000 SOL, 0 slots after launch
+BUY #2 GOAT 2nU1AogLMqD6iLr8u2itPPimAozyZoyZ24f9TmbRW7vM paid 0.049382715 SOL, 1 slots after launch
+BUY #3 GOAT 9pdYXJGy698VVwMacH19fd5yBCy1Yq2HdfXE1M4WYTbR paid 0.049382715 SOL, 1 slots after launch
+BUY #4 GOAT 5R9BhDMMsKjLLrZYAEDfXAakx6DZ2DAWXFJaeoMB7h6u paid 0.054320986 SOL, 8 slots after launch
+BUY #5 GOAT 5R9BhDMMsKjLLrZYAEDfXAakx6DZ2DAWXFJaeoMB7h6u paid 0.054500668 SOL, 9 slots after launch
+BUY #3 HAT FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.006075492 SOL, 29 slots after launch
+BUY #4 POSUM FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.830241931 SOL, 92 slots after launch
+BUY #4 HAT FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.397723322 SOL, 31 slots after launch
+BUY #5 HAT Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.205815353 SOL, 33 slots after launch
+NEW  oiAPaNfgThZCUXrmZqQwpNWQoZ4uMLNR5znXyHjpump mmrich (makemerich) creator 2dPmGZNT3qahqupDpgfazbUqcLzgh2zBER74kvZsKz9a slot 480125024
+NEW  6oprwDYazc4KuH2n17joZDcsmyMyjpQQCw8DS9wBpump TOD (Tod) creator HqMZs9b6xUuRsECKa3vh63GC2PKZhzNPFAHPS2s6Xmrx slot 480125024
+BUY #1 TOD HqMZs9b6xUuRsECKa3vh63GC2PKZhzNPFAHPS2s6Xmrx paid 1675.549386 DOTSPAD, 0 slots after launch
+BUY #1 mmrich 2dPmGZNT3qahqupDpgfazbUqcLzgh2zBER74kvZsKz9a paid 0.099525837 SOL, 0 slots after launch
+BUY #2 mmrich 6LUhi1CtmedRW7bySwLGe8WEUmkZN9ohaZoZZrTxKuts paid 0.028655753 SOL, 2 slots after launch
+BUY #3 mmrich Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.017048151 SOL, 3 slots after launch
+NEW  HpLHreJbpzN9G1FWPa5eu5pZfonj4abqsAhwJa5epump $GOAT (goat coin) creator 7AUb9nEU22XGL4F32bsFkN59hDq7gPCYSiwR7rXPVwmL slot 480125031
+BUY #1 $GOAT 7AUb9nEU22XGL4F32bsFkN59hDq7gPCYSiwR7rXPVwmL paid 0.301716455 SOL, 0 slots after launch
+BUY #4 mmrich Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.035087505 SOL, 8 slots after launch
+BUY #5 mmrich Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.039024579 SOL, 11 slots after launch
+BUY #2 $GOAT H3858uyhd33iB5BqgN5CWHNZWyzG7xjqdJGNW5voT1dG paid 0.098765431 SOL, 4 slots after launch
+BUY #3 $GOAT Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.131897719 SOL, 15 slots after launch
+NEW  6M8ZJyjX8fnhgvcfcmSrdAGMHbixTouTNAqEVSJYpump $AURA (AURACOIN) creator EwAmRML5e1ZKsVNK3BgRaVeb1tEJR1xiCrGjBaFMkxBy slot 480125049
+BUY #1 $AURA EwAmRML5e1ZKsVNK3BgRaVeb1tEJR1xiCrGjBaFMkxBy paid 0.097334587 SOL, 0 slots after launch
+BUY #4 $GOAT Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.025468414 SOL, 22 slots after launch
+NEW  4dH4itN2MDeHS4ps2xvjKcpX7hpw9ZtgjTN4dTpvpump WISH (christmas) creator 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p slot 480125054
+BUY #5 $GOAT LtHjaJb6rr83Srud7cFiZkxFHBQXdF1cDyEPRWAhqpw paid 0.017216986 SOL, 24 slots after launch
+BUY #1 WISH 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p paid 1.970090342 SOL, 0 slots after launch
+BUY #2 WISH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.058649116 SOL, 9 slots after launch
+BUY #3 WISH GQQaxo594tB6TS3WTWkErN3VEMgNDhJr9JkM35bB4ahj paid 0.098765431 SOL, 14 slots after launch
+BUY #4 WISH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.622018463 SOL, 20 slots after launch
+BUY #5 WISH Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.059375945 SOL, 22 slots after launch
+NEW  G2kArzK9zL2zzKLcDKkMqdWiNgf5xoqcqtzm8VL24ak9 FUNNY (The Funny) creator C7JR3WkiBNfos3cdqpBq8WrxYaQYat5fLayVbVt68HGK slot 480125086
+BUY #1 FUNNY C7JR3WkiBNfos3cdqpBq8WrxYaQYat5fLayVbVt68HGK paid 2.033200 SPCX, 0 slots after launch
+NEW  9v9tCUrpSxks3zkmKowprjZgfoDQR7wDpiyscGmfpump ??? (???) creator Eo9uvmDs4U1dZgmb1FcijpJRXWeH6sAAmNaopM7Mm9GT slot 480125087
+BUY #1 ??? Eo9uvmDs4U1dZgmb1FcijpJRXWeH6sAAmNaopM7Mm9GT paid 0.172848365 SOL, 0 slots after launch
+NEW  4wcUV68nCC4sp28PM8SMEijpTVExTdGGSbP6QEnRpump TDK (They Don't Know) creator 8s927nFr7zjUGWk9Eok2pTckSAP2QLQUL5dzAeDhSJ98 slot 480125087
+BUY #1 TDK 8s927nFr7zjUGWk9Eok2pTckSAP2QLQUL5dzAeDhSJ98 paid 3.274254 SPCX, 0 slots after launch
+BUY #2 TDK AkddJqWNdWyiedjx3aoPFsq221HZpbHK99bUvVVhBMCx paid 0.050765 SPCX, 2 slots after launch
+BUY #3 TDK 5RvyGVXhBdqyrrMSZoGJa5SYEqPuA1nfq2BwuegMo4k4 paid 0.040613 SPCX, 3 slots after launch
+NEW  HMTjqpRySUETFRPBZeuKrYa8hZRFapgvgkjsDT8Mpump FUNNY (The Funny) creator 7BVsMqCRoeEtvVeasYGrRhy83gHr5ZSJBnpV7QeCFQs4 slot 480125092
+BUY #1 FUNNY 7BVsMqCRoeEtvVeasYGrRhy83gHr5ZSJBnpV7QeCFQs4 paid 2.044345 SPCX, 0 slots after launch
+BUY #2 FUNNY 6zSSzLF7wZQjRqNZqgnBxHdr4e9isB6t8h7oZyk2vaxi paid 0.809562 SPCX, 0 slots after launch
+BUY #3 FUNNY 6zSSzLF7wZQjRqNZqgnBxHdr4e9isB6t8h7oZyk2vaxi paid 0.809562 SPCX, 0 slots after launch
+BUY #4 FUNNY HuDcjeVDHx8BXmPBqu871BqFjMBxtEzFNcpFRE4x1iSu paid 0.809562 SPCX, 0 slots after launch
+BUY #2 ??? BrgwLdFYesTaxVZYCF2DXqMFhecepRjMjuzpyQUrv137 paid 0.017920765 SOL, 8 slots after launch
+NEW  HUQZmVy469TLCtyjMtkeLhoukptxsK4hgzNgoQZnpump uinhim (uinhim) creator QX9mQm7WAqBRUU69rxy7YMr86FDZapU64x7XRUZuMZn slot 480125095
+BUY #1 uinhim QX9mQm7WAqBRUU69rxy7YMr86FDZapU64x7XRUZuMZn paid 0.097383472 SOL, 0 slots after launch
+BUY #3 ??? FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.086717376 SOL, 10 slots after launch
+BUY #5 FUNNY HyR8zbsSMkbQgwAMBQieSCSmjieYnd7TQRnsC6GdAmmY paid 0.006030 SPCX, 5 slots after launch
+NEW  44cJA31qmhPtgkNM2aVrWP9uxeMpq6jtXJsvbNZSHYMD FUNNY (The Funny) creator 5hsvvaEgHjovcGto7KfvDbiDPj4PLhUynRqz2uXMAJsn slot 480125098
+BUY #4 ??? Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.029483242 SOL, 13 slots after launch
+GRAD 88EBLC9KtKzMAZ4iyYXTTm75nsKNYje5hKAgx2MHpump ? pool DF5tgqftKLAaCCGriLWriZmNkdiKkds3FT1iQL137UzB, created before this listener started
+BUY #5 ??? GQQaxo594tB6TS3WTWkErN3VEMgNDhJr9JkM35bB4ahj paid 0.098765431 SOL, 15 slots after launch
+BUY #4 TDK HQtokAxaRi1YECpnpCP19UiZFPvHv3rQgTmPXJmnmXZt paid 0.423992 SPCX, 15 slots after launch
+BUY #5 TDK 6EGJV7xvNh8cNpCi7kfpNmjyNRb3NDBdm7JcJHvu1tW8 paid 0.851212 SPCX, 15 slots after launch
+NEW  5wkc7KgVvFEDjwBYFfahwgJd1944EYmk5i6EDWjZWH5t TDK (They Don't Know) creator 5hsvvaEgHjovcGto7KfvDbiDPj4PLhUynRqz2uXMAJsn slot 480125103
+BUY #2 $AURA Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.007008973 SOL, 58 slots after launch
+BUY #3 $AURA Bfz7HV5irjFXFDttjHTgC4446sUJcvhoCsK2RXn2KDtX paid 0.009837036 SOL, 65 slots after launch
+NEW  5mSZ2eLv9frKBxxfDxuJrtZEXHU6EnYuCciY5fuXpump TDK (They Don't Know) creator 8s927nFr7zjUGWk9Eok2pTckSAP2QLQUL5dzAeDhSJ98 slot 480125119
+BUY #1 TDK 8s927nFr7zjUGWk9Eok2pTckSAP2QLQUL5dzAeDhSJ98 paid 3.270966 SPCX, 0 slots after launch
+BUY #2 TDK 5RvyGVXhBdqyrrMSZoGJa5SYEqPuA1nfq2BwuegMo4k4 paid 0.040604 SPCX, 2 slots after launch
+NEW  FiFWSsaRejQDf5GxxoT4xiSgiNZi8g3ydWAbkx49pump GOOD (TheGood,TheTrue,AndTheBeautiful) creator FciWQ5qfCFcdtqRUh9kvzbWr1WfuXAJgzh6FrmRxxVLz slot 480125121
+BUY #1 GOOD FciWQ5qfCFcdtqRUh9kvzbWr1WfuXAJgzh6FrmRxxVLz paid 6.130730 SPCX, 0 slots after launch
+BUY #2 uinhim Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.026286088 SOL, 27 slots after launch
+NEW  Dy9jZEnaNV3VVUcDLkJ2JHAUDFTgPc74rQ7HdNGQpump WISH (christmas) creator 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p slot 480125125
+BUY #1 WISH 2cCAZ5hxqwpQqWoSrxA7fYjjgAdqw1YTgURaj3xEpR2p paid 1.970090342 SOL, 0 slots after launch
+BUY #3 uinhim FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT paid 0.034682133 SOL, 32 slots after launch
+BUY #4 uinhim Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.029509681 SOL, 35 slots after launch
+BUY #5 uinhim Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.040707462 SOL, 45 slots after launch
+NEW  CU92sohMHJYZscJiQKKNLRow2PUqi7ZQNR7ixWfgpump USMS (USMS) creator ENLKA9vpnzgBP4U7zy6qC4YgYnw6DFxQNfEEi4tSRLoB slot 480125141
+BUY #1 USMS ENLKA9vpnzgBP4U7zy6qC4YgYnw6DFxQNfEEi4tSRLoB paid 0.077868179 SOL, 0 slots after launch
+NEW  Br3PXFbfF7WGnFHQSQF3kseW3gkyxMmGnFxZS6Phpump CUCKJACK (CUCKJACK) creator 2GRpVGN2ZqwTqL5M9ZddrL4Cbt387gSog6FjjjhMdAss slot 480125145
+BUY #2 USMS Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.026155921 SOL, 4 slots after launch
+BUY #1 CUCKJACK 2GRpVGN2ZqwTqL5M9ZddrL4Cbt387gSog6FjjjhMdAss paid 2.860673 SPCX, 0 slots after launch
+BUY #3 USMS Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA paid 0.022385986 SOL, 6 slots after launch
+NEW  3yMBc8x7S9XN3ghEC8oovHcJUHABjH4zeYU9wWoipump MCH (MoonChacha) creator 7ETWxhrz4cKDHDHzPK3fSisVRWCrnbBWgJtnQ8wVbyvi slot 480125155
+BUY #1 MCH 7ETWxhrz4cKDHDHzPK3fSisVRWCrnbBWgJtnQ8wVbyvi paid 0.097383472 SOL, 0 slots after launch
+done: 48 created, 1 graduated
