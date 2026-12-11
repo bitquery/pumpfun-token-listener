@@ -3,7 +3,7 @@
 One Bitquery WebSocket subscription, two feeds:
   events: Pump.fun create and migrate instructions
   buys:   buys on the Pump.fun bonding curve
-Run:  BITQUERY_TOKEN=... python listener.py [minutes]
+Run:  BITQUERY_TOKEN=... python listener.py [minutes]   (default 7)
 """
 import asyncio, json, os, sys, time
 from datetime import datetime
@@ -12,7 +12,7 @@ import websockets
 
 PUMP = "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P"
 URL = "wss://streaming.bitquery.io/graphql?token=" + os.environ["BITQUERY_TOKEN"]
-FIRST_BUYERS = 5          # buyers to report per new token
+FIRST_BUYERS = 5          # buys to report per new token (one wallet can make several)
 HOLD_SECONDS = 30         # how long a buy waits for its create record
 KEEP_SECONDS = 24 * 3600  # 93% of graduations happen within a day of creation
 
@@ -45,7 +45,7 @@ subscription {
 """ % PUMP
 
 tokens, waiting, graduated = {}, {}, set()   # mint -> token, mint -> early buys, mints reported
-stats = {"created": 0, "graduated": 0}
+stats = {"created": 0, "graduated": 0, "early_buys": 0, "repeat_migrates": 0, "bytes": 0}
 
 
 def ts(block):
@@ -59,6 +59,11 @@ def account(ins, *names):
             return ins["Accounts"][ins["Program"]["AccountNames"].index(name)]["Address"]
 
 
+def clean(text):
+    """Names and symbols are typed by the creator: drop line breaks and other non-printing characters."""
+    return "".join(c for c in str(text) if c.isprintable())
+
+
 def on_buy(row):
     mint = row["Trade"]["Buy"]["Currency"]["MintAddress"]
     token = tokens.get(mint)
@@ -68,9 +73,9 @@ def on_buy(row):
     if len(token["buyers"]) < FIRST_BUYERS:
         sell = row["Trade"]["Sell"]
         token["buyers"].append(row["Transaction"]["Signer"])
-        print("BUY #%d %s %s paid %s %s, %d slots after launch" % (
-            len(token["buyers"]), token["symbol"], row["Transaction"]["Signer"], sell["Amount"],
-            sell["Currency"]["Symbol"], int(row["Block"]["Slot"]) - token["slot"]), flush=True)
+        print("BUY #%d %s %s buyer %s paid %s %s, %d slots after launch" % (
+            len(token["buyers"]), mint, token["symbol"], row["Transaction"]["Signer"], sell["Amount"],
+            clean(sell["Currency"]["Symbol"]), int(row["Block"]["Slot"]) - token["slot"]), flush=True)   # symbols repeat, so print the mint
 
 
 def on_event(row):
@@ -78,16 +83,18 @@ def on_event(row):
     if ins["Program"]["Method"].startswith("create"):
         mint = account(ins, "mint")
         args = {a["Name"]: a["Value"].get("string") for a in ins["Program"]["Arguments"]}
-        tokens[mint] = {"symbol": args.get("symbol"), "slot": slot, "time": ts(row["Block"]), "buyers": []}
+        tokens[mint] = {"symbol": clean(args.get("symbol")), "slot": slot, "time": ts(row["Block"]), "buyers": []}
         stats["created"] += 1
         print("NEW  %s %s (%s) creator %s slot %d" % (
-            mint, args.get("symbol"), args.get("name"), account(ins, "user"), slot), flush=True)
+            mint, tokens[mint]["symbol"], clean(args.get("name")), account(ins, "user"), slot), flush=True)
         early = sorted(waiting.pop(mint, []), key=lambda b: (int(b[1]["Block"]["Slot"]), b[1]["Transaction"]["Index"]))
+        stats["early_buys"] += len(early)
         for _, buy in early:
             on_buy(buy)
     else:                                   # migrate or migrate_v2: the token graduated
         mint = account(ins, "base_mint", "mint")
         if mint in graduated:               # about half of graduated tokens get a second migrate record
+            stats["repeat_migrates"] += 1
             return
         graduated.add(mint)
         stats["graduated"] += 1
@@ -110,7 +117,9 @@ async def listen(stop_at):
         await ws.send(json.dumps({"type": "connection_init"}))
         await ws.send(json.dumps({"id": "1", "type": "start", "payload": {"query": SUBSCRIPTION}}))
         while time.time() < stop_at:
-            msg = json.loads(await asyncio.wait_for(ws.recv(), timeout=30))
+            raw = await asyncio.wait_for(ws.recv(), timeout=30)
+            stats["bytes"] += len(raw)
+            msg = json.loads(raw)
             if msg.get("type") in ("error", "connection_error"):
                 raise RuntimeError(json.dumps(msg)[:500])
             data = ((msg.get("payload") or {}).get("data") or {}).get("Solana") or {}
@@ -122,7 +131,7 @@ async def listen(stop_at):
 
 
 async def main():
-    minutes = float(sys.argv[1]) if len(sys.argv) > 1 else 15
+    minutes = float(sys.argv[1]) if len(sys.argv) > 1 else 7
     stop_at = time.time() + minutes * 60
     while time.time() < stop_at:
         try:
@@ -130,7 +139,9 @@ async def main():
         except (OSError, asyncio.TimeoutError, websockets.ConnectionClosed) as err:
             print("stream dropped (%s), reconnecting" % type(err).__name__, flush=True)
             await asyncio.sleep(2)
-    print("done: %(created)d created, %(graduated)d graduated" % stats)
+    stats["mb"] = stats["bytes"] / 1e6
+    print("done: %(created)d created, %(graduated)d graduated, %(early_buys)d buys arrived before their create record, "
+          "%(repeat_migrates)d repeat migrate records skipped, %(mb).1f MB received" % stats)
 
 
 if __name__ == "__main__":
