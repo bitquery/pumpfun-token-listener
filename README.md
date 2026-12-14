@@ -68,4 +68,4 @@ A full 15-minute run from 11 December 2026 is in [sample-output.txt](sample-outp
 
 ## Measured
 
-Coins created 26 November to 2 December 2026 (UTC), each followed for 7 days: 289,484 created, 5,517 graduated (1.91%, about 1 in 52). Median time from creation to graduation: 207 seconds.
+Coins created 26 November to 2 December 2026 (UTC), each followed for 7 days: 280,313 created, 5,485 graduated (1.96%, about 1 in 51). Median time from creation to graduation: 210 seconds. Successful transactions only.
